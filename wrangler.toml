@@ -1,4 +1,4 @@
-name = "workers-ai2api"
+name = "workersai2api"
 main = "_worker.js"
 compatibility_date = "2026-06-30"
 
